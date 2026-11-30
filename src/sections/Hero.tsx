@@ -35,11 +35,7 @@ export function Hero() {
         baria-label="Ilustração abstrata de conexões entre frontend, backend e inteligência artificial"
         role="img"
       >
-        <img
-          className="art-visual"
-          src="../../public/aboutImage.svg"
-          alt="aboutImage"
-        />
+        <img src="../../public/aboutImage.svg" alt="aboutImage" />
       </div>
       <a className="scroll-note" href="#sobre">
         <ArrowDown size={15} /> Um pouco sobre minha jornada

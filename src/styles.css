@@ -204,6 +204,7 @@ h1 > span {
 .hero-art {
   height: 450px;
   position: relative;
+  justify-self: center;
   overflow: hidden;
   background: radial-gradient(ellipse at 50% 50%, #b5ed7418, transparent 65%);
   border: 1px solid #293024;
