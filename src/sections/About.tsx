@@ -1,0 +1,40 @@
+import { SectionLabel } from "../components/ui/SectionLabel";
+export function About() {
+  return (
+    <section id="sobre" className="section about">
+      <div>
+        <SectionLabel number="01">SOBRE MIM</SectionLabel>
+      </div>
+      <div className="about-text">
+        <p>
+          Sou Carlos Henrique Racobaldo Luz Montes, desenvolvedor Full-Stack e GameDev
+          formado em Engenharia da Computação pela{" "}
+          <strong>Universidade SENAI CIMATEC</strong> experiência em
+          desenvolvimento web, desde o design de componentes no frontend até a
+          integração de serviços no backend.
+        </p>
+        <p>
+          No frontend, trabalho com React, TypeScript e Tailwind CSS, além de
+          ter uma base sólida em Angular e JavaScript. No backend, tenho
+          experiência no desenvolvimento de APIs REST, utilizando Python, Java e
+          C# para soluções complementares.
+        </p>
+        <p>
+          Utilizo Git e GitHub para controle de versão e Docker para
+          containerização. Além disso, tenho familiaridade com bancos de dados
+          relacionais (PostgreSQL, MySQL) e não relacionais (MongoDB),
+          ferramentas de gestão de tarefas como Jira e Trello, vibe coding e
+          Spec-Driven Development.
+        </p>
+        <div className="about-facts">
+          <span>
+            <strong>Salvador, BA</strong>Base no Brasil
+          </span>
+          <span>
+            <strong>Inglês avançado</strong>Português nativo
+          </span>
+        </div>
+      </div>
+    </section>
+  );
+}
