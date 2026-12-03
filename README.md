@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Abra [localhost:3000](http://localhost:3000).
+
 
 ## Produção
 
