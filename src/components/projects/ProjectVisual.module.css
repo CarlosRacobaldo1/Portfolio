@@ -1,0 +1,181 @@
+.movies {
+  background: #323c33;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-top: 40px;
+}
+.movieUi {
+  width: 78%;
+  background: #111914;
+  border: 1px solid #657462;
+  border-radius: 8px 8px 0 0;
+  padding: 24px 23px;
+  height: 205px;
+  box-shadow: 0 10px 45px #0006;
+  transform: rotate(-5deg) translateY(6px);
+}
+.miniNav {
+  font-size: 12px;
+  letter-spacing: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #d5dab9;
+}
+.posters {
+  display: flex;
+  gap: 12px;
+  margin-top: 23px;
+  height: 109px;
+}
+.posters span {
+  flex: 1;
+  border-radius: 3px;
+  background:
+    linear-gradient(145deg, #bcbb8270, transparent),
+    radial-gradient(ellipse at 50% 90%, #171f14 35%, #c2b381 36%, #515941 60%);
+}
+.posters span:nth-child(2) {
+  background:
+    linear-gradient(35deg, #1a211f, transparent),
+    repeating-linear-gradient(110deg, #737d8655 0 9px, transparent 10px 22px),
+    #2e3b4c;
+}
+.posters span:nth-child(3) {
+  background:
+    radial-gradient(circle at 65% 35%, #e0bda2 0 10%, transparent 11%),
+    linear-gradient(25deg, #352d2d 30%, #8c6250 31% 60%, #443b34 61%);
+}
+.miniLine {
+  margin-top: 14px;
+  width: 70%;
+  height: 3px;
+  background: #3d4a37;
+}
+.space {
+  background: radial-gradient(ellipse at 50% 100%, #374338, #14222b 65%);
+}
+.starfield {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(#dce2b6 1px, transparent 1px),
+    radial-gradient(#8a9d93 1px, transparent 1px);
+  background-size:
+    43px 47px,
+    71px 61px;
+  background-position:
+    20px 10px,
+    0 20px;
+  opacity: 0.35;
+}
+.spaceTitle {
+  position: absolute;
+  top: 55px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: monospace;
+  font-size: 32px;
+  letter-spacing: 9px;
+  font-weight: 400;
+  color: #d4e9bb;
+  text-shadow: 0 0 25px #c4ef7930;
+}
+.spaceTitle b {
+  font-size: 17px;
+  letter-spacing: 10px;
+  font-weight: 400;
+}
+.spaceship {
+  position: absolute;
+  bottom: 30px;
+  left: 49%;
+  color: #c4ef79;
+  font-size: 32px;
+  text-shadow: 0 10px 14px #c4ef7955;
+}
+.database {
+  background: #263728;
+  display: grid;
+  place-items: center;
+}
+.dbArt {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  color: #bad1a5;
+  position: relative;
+}
+.dbArt > span {
+  font-family: monospace;
+  font-size: 12px;
+}
+.dbArt > span:first-child {
+  padding: 17px;
+  border: 1px solid #647955;
+  border-radius: 5px;
+}
+.dbArt > span:last-child {
+  position: absolute;
+  top: 80px;
+  right: 5px;
+  font-size: 10px;
+}
+.dbConnector {
+  height: 1px;
+  width: 35px;
+  background: #8fac72;
+}
+.platform {
+  background: #343944;
+}
+.platformArt {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, #29342e 20%, transparent 20%);
+}
+.platformBlock {
+  position: absolute;
+  height: 23px;
+  background: #596449;
+  border-top: 6px solid #a6bc78;
+  bottom: 65px;
+  width: 110px;
+  box-shadow: 0 8px #232e26;
+}
+.blockOne {
+  left: 0;
+  bottom: 40px;
+  width: 150px;
+}
+.blockTwo {
+  left: 45%;
+  bottom: 90px;
+  width: 85px;
+}
+.blockThree {
+  right: 0;
+  bottom: 135px;
+}
+.pixelPlayer {
+  position: absolute;
+  left: 52%;
+  bottom: 118px;
+  width: 15px;
+  height: 23px;
+  background: #d1c68f;
+  box-shadow:
+    0 -9px #647d71,
+    5px 0 #d1c68f;
+}
+.pixelCloud {
+  position: absolute;
+  top: 50px;
+  left: 85px;
+  width: 80px;
+  height: 15px;
+  background: #a0a79c35;
+  box-shadow: 15px -12px #a0a79c35;
+}

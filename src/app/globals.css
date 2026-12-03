@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-heading: "Manrope", sans-serif;
+  --color-canvas: #101310;
+  --color-ink: #f0f0e9;
+  --color-muted: #a3aca0;
+  --color-accent: #c4ef79;
+  --color-line: #30372e;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth scroll-pt-[110px] bg-canvas font-sans leading-[normal] text-ink max-[761px]:scroll-pt-[85px] motion-reduce:scroll-auto;
+    font-synthesis: none;
+  }
+
+  h2, h3 {
+    @apply font-heading;
+  }
+
+  h2 {
+    @apply text-[39px] leading-[1.22] font-medium tracking-[-1.6px] max-[761px]:text-[31px];
+  }
+
+  button, summary {
+    @apply cursor-pointer;
+  }
+
+  button, a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:focus-visible, a:focus-visible, summary:focus-visible {
+    @apply outline-2 outline-offset-[6px] outline-accent;
+  }
+
+  ::selection {
+    @apply bg-accent text-canvas;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+}
+
+@layer components {
+  .page-width {
+    @apply mx-auto max-w-[1280px] min-[1500px]:max-w-[1360px];
+  }
+
+  .section {
+    @apply border-t border-line px-12 py-[88px] max-[1051px]:px-[30px] max-[1051px]:py-[70px] max-[761px]:px-[22px] max-[761px]:py-[58px];
+  }
+
+  .eyebrow {
+    @apply flex items-center gap-2.5 text-[10px] font-semibold tracking-[2px];
+  }
+
+  .action-button {
+    @apply inline-flex items-center justify-center gap-5 rounded-[5px] px-[19px] py-[15px] text-[12px] font-semibold transition-[translate,background-color] duration-200 hover:-translate-y-[3px] max-[761px]:p-3.5 max-[761px]:text-[11px];
+  }
+
+  .text-link {
+    @apply inline-flex items-center gap-3 text-[12px] hover:text-accent;
+  }
+}

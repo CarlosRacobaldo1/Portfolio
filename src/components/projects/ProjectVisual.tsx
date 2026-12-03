@@ -1,42 +1,46 @@
+import styles from "./ProjectVisual.module.css";
 import { Database } from "lucide-react";
 import type { ProjectVisualType } from "../../types/portfolio";
 export function ProjectVisual({ type }: { type: ProjectVisualType }) {
   return (
-    <div className={`project-visual ${type}`} aria-hidden="true">
+    <div
+      className={`relative h-65 overflow-hidden transition-[scale] duration-400 group-hover:scale-[1.025] max-[761px]:h-61.25 ${styles[type]}`}
+      aria-hidden="true"
+    >
       {type === "movies" ? (
-        <div className="movie-ui">
-          <div className="mini-nav">CINEMA</div>
-          <div className="posters">
+        <div className={styles.movieUi}>
+          <div className={styles.miniNav}>CINEMA</div>
+          <div className={styles.posters}>
             <span />
             <span />
             <span />
           </div>
-          <div className="mini-line" />
+          <div className={styles.miniLine} />
         </div>
       ) : type === "space" ? (
         <>
-          <div className="starfield" />
-          <span className="space-title">
+          <div className={styles.starfield} />
+          <span className={styles.spaceTitle}>
             SPACE
             <br />
             <b>DEFENDER</b>
           </span>
-          <span className="spaceship">▲</span>
+          <span className={styles.spaceship}>▲</span>
         </>
       ) : type === "database" ? (
-        <div className="db-art">
+        <div className={styles.dbArt}>
           <span>Spring Boot</span>
-          <div className="db-connector" />
+          <div className={styles.dbConnector} />
           <Database size={70} strokeWidth={1} />
           <span>MongoDB</span>
         </div>
       ) : (
-        <div className="platform-art">
-          <span className="pixel-cloud" />
-          <span className="pixel-player" />
-          <span className="platform-block block-one" />
-          <span className="platform-block block-two" />
-          <span className="platform-block block-three" />
+        <div className={styles.platformArt}>
+          <span className={styles.pixelCloud} />
+          <span className={styles.pixelPlayer} />
+          <span className={`${styles.platformBlock} ${styles.blockOne}`} />
+          <span className={`${styles.platformBlock} ${styles.blockTwo}`} />
+          <span className={`${styles.platformBlock} ${styles.blockThree}`} />
         </div>
       )}
     </div>
